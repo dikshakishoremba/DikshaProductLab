@@ -1,0 +1,57 @@
+# productwithdiksha
+
+Diksha Kishore's portfolio site. The landing page introduces me, and the portfolio, problem-solving dashboard and content hub branch off from it.
+
+**Stack:** [Astro](https://astro.build) (static site) → GitHub → Cloudflare Pages (free tier). The only running cost is the domain.
+
+## How it works: content is data
+
+Pages never hold hard-coded facts. They render whatever is in these files, so **updating the site means editing content, not HTML**.
+
+| What you want to change | Edit this | Shows up on |
+|---|---|---|
+| Name, headline, tagline, About text, the 4 proof stats, links | `src/data/profile.json` | Landing page, header, footer |
+| Add or edit a case study | one `.md` file per project in `src/content/projects/` | Landing cards (`featured: true`), `/work`, `/work/<file-name>` |
+| Add a problem to the dashboard | copy `src/content/problems/example-problem.md`, set `draft: false` | `/dashboard` |
+| Add a video or post | add an entry to `src/data/media.json` with `draft: false` | `/content` |
+| Colors and fonts | the variables at the top of `src/styles/global.css` | Everywhere |
+| Profile photo | put the image in `public/` and set `"photo": "/your-file.jpg"` in `profile.json` | Hero |
+| Resume | put the PDF at `public/resume.pdf` | Resume buttons |
+
+Every file is checked against a schema (`src/content.config.ts`, `src/lib/profile.ts`). If a field is missing or misspelled, the build fails with a clear message instead of publishing a broken page.
+
+Placeholders in `[SQUARE BRACKETS]` still need real content.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev        # http://localhost:4321, updates live as you edit
+npm run build      # production build into dist/
+npm run preview    # serve the production build
+```
+
+## Deploy (Cloudflare Pages)
+
+1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick this repo.
+2. Framework preset: **Astro**. Build command `npm run build`, output directory `dist`.
+3. Every push to `main` rebuilds and redeploys automatically. No GitHub Actions needed.
+4. Custom domain: Pages project → Custom domains → add `productwithdiksha.com`.
+
+## Repo map
+
+```
+src/
+  data/profile.json        ← who I am (landing page content)
+  data/media.json          ← content hub entries
+  content/projects/*.md    ← case studies
+  content/problems/*.md    ← problem-solving dashboard entries
+  content.config.ts        ← schemas for the collections
+  lib/profile.ts           ← schema for profile.json
+  styles/global.css        ← Sea mist theme tokens + styles
+  layouts/Base.astro       ← header, footer, fonts
+  pages/                   ← index, /work, /work/[id], /dashboard, /content
+docs/
+  ROADMAP.md               ← what's next, phase by phase
+  DECISIONS.md             ← why things are built this way
+```

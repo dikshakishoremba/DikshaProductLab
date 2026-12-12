@@ -1,0 +1,16 @@
+{
+  "name": "productwithdiksha",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Diksha Kishore's portfolio: a content-driven Astro site hosted on Cloudflare Pages.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro build"
+  },
+  "dependencies": {
+    "astro": "7.5.1"
+  }
+}

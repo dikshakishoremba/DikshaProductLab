@@ -1,0 +1,49 @@
+---
+import '../styles/global.css';
+import { profile } from '../lib/profile';
+
+interface Props { title?: string; description?: string }
+const { title = `${profile.name} · Product Manager`, description = profile.tagline } = Astro.props;
+const { links } = profile;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="/">{profile.name}</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#about">About</a>
+        <a href="/#work">Portfolio</a>
+        <a href="/dashboard">Problem dashboard</a>
+        <a href="/content">Content</a>
+        <a class="btn btn-primary" href={profile.resumeUrl}>Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <span>© {new Date().getFullYear()} {profile.name} · {profile.siteName}</span>
+      <nav aria-label="Elsewhere">
+        {links.linkedin && <a href={links.linkedin}>LinkedIn</a>}
+        {links.github && <a href={links.github}>GitHub</a>}
+        {links.email && <a href={`mailto:${links.email}`}>Email</a>}
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>

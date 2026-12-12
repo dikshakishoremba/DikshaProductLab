@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const items = (await getCollection('media', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+<Base title="Content hub · Diksha Kishore">
+  <section class="page">
+    <p class="eyebrow">Explore</p>
+    <h1 class="display">Content hub</h1>
+    <p class="prose" style="color: var(--muted)">Videos and posts on product, tech and careers.</p>
+    <div class="list">
+      {items.length === 0
+        ? <div class="empty">First videos and posts coming soon.</div>
+        : items.map((i) => (
+          <a class="card" href={i.data.url}>
+            <span class="tag">{i.data.type}</span>
+            <span class="title">{i.data.title}</span>
+          </a>
+        ))}
+    </div>
+  </section>
+</Base>

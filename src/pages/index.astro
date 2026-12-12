@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { profile } from '../lib/profile';
+
+const projects = (await getCollection('projects', ({ data }) => data.featured && !data.draft))
+  .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, 3);
+---
+<Base>
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">{profile.eyebrow}</p>
+      <h1 class="display">{profile.headline}</h1>
+      <p class="tagline">{profile.tagline}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href={profile.resumeUrl}>Download latest resume</a>
+        <a class="btn btn-ghost" href="#work">See what I've built</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      {profile.photo
+        ? <img class="photo" src={profile.photo} alt={profile.photoAlt} />
+        : <div class="photo" role="img" aria-label="Photo coming soon">Profile photo</div>}
+    </div>
+  </section>
+
+  <section class="proof" aria-label="Highlights">
+    {profile.proof.map((p) => (
+      <div>
+        <div class="value">{p.value}</div>
+        <div class="label">{p.label}</div>
+      </div>
+    ))}
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title display">About</h2>
+    <div class="body">
+      {profile.about.map((para) => <p>{para}</p>)}
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2 class="section-title display">Selected work</h2>
+      <a href="/work" style="font-weight: 600">All case studies →</a>
+    </div>
+    <div class="cards">
+      {projects.map((p) => (
+        <a class="card" href={`/work/${p.id}`}>
+          <span class="tag">{p.data.tag}</span>
+          <span class="title">{p.data.title}</span>
+          <span class="summary">{p.data.summary}</span>
+          <span class="result">Result: {p.data.result}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="explore" id="explore">
+    <a class="tile tile-dark" href="/dashboard">
+      <span class="kicker">Explore</span>
+      <span class="name">Problem-solving dashboard →</span>
+      <span class="desc">Real organizational problems, how I framed them, and what shipped.</span>
+    </a>
+    <a class="tile tile-warm" href="/content">
+      <span class="kicker">Explore</span>
+      <span class="name">Content hub →</span>
+      <span class="desc">Videos and posts on product, tech and careers.</span>
+    </a>
+  </section>
+</Base>

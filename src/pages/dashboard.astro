@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const problems = (await getCollection('problems', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+---
+<Base title="Problem-solving dashboard · Diksha Kishore">
+  <section class="page">
+    <p class="eyebrow">Explore</p>
+    <h1 class="display">Problem-solving dashboard</h1>
+    <p class="prose" style="color: var(--muted)">Real organizational problems, how I framed them, and what shipped.</p>
+    <div class="list">
+      {problems.length === 0
+        ? <div class="empty">First entries coming soon.</div>
+        : problems.map((p) => (
+          <div class="card">
+            <span class="tag">{p.data.area} · {p.data.status}</span>
+            <span class="title">{p.data.title}</span>
+            <span class="summary">{p.data.summary}</span>
+          </div>
+        ))}
+    </div>
+  </section>
+</Base>
