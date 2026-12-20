@@ -2,7 +2,7 @@
 
 Diksha Kishore's portfolio site. The landing page introduces me, and the portfolio, problem-solving dashboard and content hub branch off from it.
 
-**Stack:** [Astro](https://astro.build) (static site) → GitHub → Cloudflare Pages (free tier). The only running cost is the domain.
+**Stack:** [Astro](https://astro.build) (static site) → GitHub → Firebase Hosting on Google Cloud (free Spark plan). The only running cost is the domain.
 
 ## How it works: content is data
 
@@ -33,12 +33,13 @@ npm run build      # production build into dist/
 npm run preview    # serve the production build
 ```
 
-## Deploy (Cloudflare Pages)
+## Deploy (Firebase Hosting, Google Cloud)
 
-1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick this repo.
-2. Framework preset: **Astro**. Build command `npm run build`, output directory `dist`.
-3. Every push to `main` rebuilds and redeploys automatically. No GitHub Actions needed.
-4. Custom domain: Pages project → Custom domains → add `productwithdiksha.com`.
+Live at **https://dikshaproductlab.web.app** (Firebase project `dikshaproductlab`, free Spark plan).
+
+- **Manual deploy** (from Cloud Shell, inside the repo): `git pull && npm run build && firebase deploy`
+- **Automatic deploy:** a GitHub Action builds and deploys on every push to `main` (workflow files in `.github/workflows/`).
+- **Custom domain:** Firebase console → Hosting → Add custom domain → `productwithdiksha.com`, then add the DNS records it shows at the registrar.
 
 ## Repo map
 

@@ -15,10 +15,11 @@
 - [ ] Write the three case-study pages properly
 
 ## Phase 2: Go live
-- [ ] Buy `productwithdiksha.com`
-- [ ] Connect repo to Cloudflare Pages, attach domain
-- [ ] Turn on Cloudflare Web Analytics
-- [ ] Make the repo public (proof of work)
+- [x] Live on Firebase Hosting: https://dikshaproductlab.web.app
+- [ ] Automatic deploys from GitHub (workflow files + service-account secret)
+- [ ] Buy `productwithdiksha.com` and connect it in Firebase Hosting
+- [ ] Analytics (Google Analytics for Firebase, optional)
+- [ ] Decide repo visibility (currently public)
 
 ## Phase 3: Unfold the sections
 - [ ] Problem-solving dashboard: first 3 real entries

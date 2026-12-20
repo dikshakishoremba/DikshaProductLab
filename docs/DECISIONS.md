@@ -25,3 +25,9 @@ Short records of why the site is built the way it is. Add new decisions at the b
 **Decision:** Editorial layout (direction A) in the Sea mist palette.
 **Why:** Calm, approachable and readable for hiring managers, with the proof stats visible within the first screen.
 **Note:** The palette's teal is deepened to `#3F6E6B` for buttons so white text passes contrast.
+
+## 005: Host on Firebase Hosting instead of Cloudflare Pages
+**Date:** 2026-12-19
+**Decision:** Host on Firebase Hosting (Google Cloud), free Spark plan, project `dikshaproductlab`. Supersedes 003.
+**Why:** Keeps hosting in the Google Cloud account Dee chose; static hosting with free SSL and custom domains at $0.
+**Trade-off:** Automatic deploys need a GitHub Action with a service-account secret (Cloudflare did this without setup), and free data transfer is capped (plenty for a portfolio).
