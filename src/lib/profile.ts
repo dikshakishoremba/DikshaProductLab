@@ -17,7 +17,7 @@ const Profile = z.object({
   resumeUrl: z.string(),
   about: z.array(z.string()).min(1),
   proof: z.array(z.object({ value: z.string(), label: z.string() })).max(4),
-  links: z.object({ linkedin: z.string(), github: z.string(), email: z.string() }),
+  links: z.object({ linkedin: z.string(), github: z.string(), email: z.string(), substack: z.string().default('') }),
 });
 
 export const profile = Profile.parse(raw);
