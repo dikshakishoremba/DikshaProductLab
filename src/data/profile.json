@@ -1,6 +1,6 @@
 {
   "name": "Diksha Kishore",
-  "siteName": "productwithdiksha",
+  "siteName": "productwithdiksha.com",
   "eyebrow": "Product Manager · Software engineer turned PM",
   "headline": "I turn messy org problems into shipped products.",
   "tagline": "Product-minded, customer obsessed and business oriented. About 10 years across engineering and product, from supply-chain integrations to platform APIs.",
@@ -18,8 +18,9 @@
     { "value": "MD-level", "label": "Executive readouts at JPMorganChase" }
   ],
   "links": {
-    "linkedin": "",
+    "linkedin": "https://www.linkedin.com/in/dkishoreshandil/",
     "github": "https://github.com/dikshakishoremba",
-    "email": ""
+    "email": "dikshakishoremba@gmail.com"
+    "substack":"https://productwithdiksha.substack.com/"
   }
 }
