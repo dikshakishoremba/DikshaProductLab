@@ -4,18 +4,33 @@
   "eyebrow": "Product Manager · Software engineer turned PM",
   "headline": "I have an eye for problems and use my engineering-business mindset to turn them into valuable solutions",
   "tagline": "Product-minded, customer obsessed and business oriented. About 10 years across engineering and product, from supply-chain integrations to platform APIs.",
-  "photo": "",
-  "photoAlt": "Diksha Kishore",
+  "photo": "/diksha-portrait.jpg",
+  "photoAlt": "Portrait of Diksha Kishore",
+  "cover": "/diksha-cover.jpg",
+  "coverAlt": "Diksha Kishore by the Hudson River with the Manhattan skyline behind her",
+  "shareImage": "/og-cover.jpg",
   "resumeUrl": "/resume.pdf",
   "about": [
     "I started as a software engineer at Wipro supporting Johnson & Johnson's medical-devices supply chain, grew into product ownership at Software AG, and now work as a platform product manager at JPMorganChase.",
     "I'm most at home where infrastructure meets people: API migrations, data retention and self-service tools that make teams faster. I'm a builder-PM: I prototype, ship and measure small, meaningful products myself."
   ],
   "proof": [
-    { "value": "~10 yrs", "label": "Software engineer turned product manager" },
-    { "value": "500+", "label": "Supply-chain interfaces supported for a medical-devices client" },
-    { "value": "Still in use", "label": "An internal tool I built from scratch, now run as a product" },
-    { "value": "MD-level", "label": "Executive readouts at JPMorganChase" }
+    {
+      "value": "~10 yrs",
+      "label": "Software engineer turned product manager"
+    },
+    {
+      "value": "500+",
+      "label": "Supply-chain interfaces supported for a medical-devices client"
+    },
+    {
+      "value": "Still in use",
+      "label": "An internal tool I built from scratch, now run as a product"
+    },
+    {
+      "value": "MD-level",
+      "label": "Executive readouts at JPMorganChase"
+    }
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/in/dkishoreshandil/",

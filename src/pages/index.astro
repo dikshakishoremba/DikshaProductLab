@@ -20,7 +20,7 @@ const projects = (await getCollection('projects', ({ data }) => data.featured &&
     </div>
     <div class="hero-photo">
       {profile.photo
-        ? <img class="photo" src={profile.photo} alt={profile.photoAlt} />
+        ? <img class="photo" src={profile.photo} alt={profile.photoAlt} width="800" height="1000" fetchpriority="high" />
         : <div class="photo" role="img" aria-label="Photo coming soon">Profile photo</div>}
     </div>
   </section>
@@ -33,6 +33,12 @@ const projects = (await getCollection('projects', ({ data }) => data.featured &&
       </div>
     ))}
   </section>
+
+  {profile.cover && (
+    <figure class="cover">
+      <img src={profile.cover} alt={profile.coverAlt} loading="lazy" width="1920" height="1080" />
+    </figure>
+  )}
 
   <section class="about" id="about">
     <h2 class="section-title display">About</h2>

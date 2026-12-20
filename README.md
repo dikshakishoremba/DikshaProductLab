@@ -15,7 +15,9 @@ Pages never hold hard-coded facts. They render whatever is in these files, so **
 | Add a problem to the dashboard | copy `src/content/problems/example-problem.md`, set `draft: false` | `/dashboard` |
 | Add a video or post | add an entry to `src/data/media.json` with `draft: false` | `/content` |
 | Colors and fonts | the variables at the top of `src/styles/global.css` | Everywhere |
-| Profile photo | put the image in `public/` and set `"photo": "/your-file.jpg"` in `profile.json` | Hero |
+| Profile photo | put the image in `public/` and set `"photo"` in `profile.json` | Hero |
+| Cover photo | put the image in `public/` and set `"cover"` (and `"coverAlt"`) in `profile.json`; set `"cover": ""` to hide it | Wide band above About |
+| Social share image | `"shareImage"` in `profile.json` (1200×630) | Link previews on LinkedIn etc. |
 | Resume | put the PDF at `public/resume.pdf` | Resume buttons |
 
 Every file is checked against a schema (`src/content.config.ts`, `src/lib/profile.ts`). If a field is missing or misspelled, the build fails with a clear message instead of publishing a broken page.

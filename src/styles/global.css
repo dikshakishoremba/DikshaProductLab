@@ -115,3 +115,10 @@ img { max-width: 100%; display: block; }
   .hero-photo { order: -1; max-width: 180px; }
   .nav { gap: 18px; }
 }
+
+/* Cover photo band (profile.json → cover) */
+.cover { margin: 72px 0 0; }
+.cover img { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: 45% 40%; border-radius: 28px; }
+@media (max-width: 640px) { .cover { margin-top: 40px; } .cover img { aspect-ratio: 4 / 3; border-radius: 20px; } }
+.about { padding-top: 72px; }
+img.photo, .cover img { height: auto; }

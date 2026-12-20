@@ -4,10 +4,10 @@
 - [x] Pick the landing page design (direction A3, Sea mist palette)
 - [x] Astro scaffold with content-as-data collections
 - [x] Landing page, case-study pages, dashboard and content hub shells
-- [x] Private GitHub repo
+- [x] GitHub repo: dikshakishoremba/DikshaProductLab
 
 ## Phase 1: Real content (make it publishable)
-- [ ] Profile photo in `public/` and `profile.json`
+- [x] Profile photo and cover photo in `public/` and `profile.json`
 - [ ] `public/resume.pdf`
 - [ ] Replace every `[PLACEHOLDER]` (metrics on the three case studies first)
 - [ ] Final headline wording
