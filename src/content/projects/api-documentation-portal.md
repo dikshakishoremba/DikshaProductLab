@@ -4,7 +4,7 @@ tag: Self-service docs
 summary: Built a searchable, self-service API doc page from scratch with an LLM. The team still maintains and updates it.
 result: "[ADD USAGE METRIC]"
 status: shipped
-order: 1
+order: 3
 featured: true
 ---
 
