@@ -31,3 +31,8 @@ Short records of why the site is built the way it is. Add new decisions at the b
 **Decision:** Host on Firebase Hosting (Google Cloud), free Spark plan, project `dikshaproductlab`. Supersedes 003.
 **Why:** Keeps hosting in the Google Cloud account Dee chose; static hosting with free SSL and custom domains at $0.
 **Trade-off:** Automatic deploys need a GitHub Action with a service-account secret (Cloudflare did this without setup), and free data transfer is capped (plenty for a portfolio).
+
+## 006: No custom domain; the site lives at dikshaproductlab.web.app
+**Date:** 2026-12-22
+**Decision:** Use the free Firebase address https://dikshaproductlab.web.app as the site's only address. No productwithdiksha.com domain.
+**Why:** Dee's choice; keeps hosting at $0 with nothing to renew.

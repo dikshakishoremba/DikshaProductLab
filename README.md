@@ -1,4 +1,4 @@
-# productwithdiksha
+# DikshaProductLab
 
 Diksha Kishore's portfolio site. The landing page introduces me, and the portfolio, problem-solving dashboard and content hub branch off from it.
 
@@ -40,7 +40,6 @@ Live at **https://dikshaproductlab.web.app** (Firebase project `dikshaproductlab
 
 - **Manual deploy (fallback)** from Cloud Shell, inside the repo: `gcloud config set project dikshaproductlab && git pull && npm run build && firebase deploy`
 - **Automatic deploy (default):** commit to `main` and the GitHub Action `Deploy to Firebase Hosting` builds and publishes the site in ~2 minutes. Watch it in the repo's **Actions** tab (✅ live, ❌ failed). It can also be run by hand there with **Run workflow**. It uses the repo secret `FIREBASE_SERVICE_ACCOUNT_DIKSHAPRODUCTLAB` (deploy-only service account `github-deployer`).
-- **Custom domain:** Firebase console → Hosting → Add custom domain → `productwithdiksha.com`, then add the DNS records it shows at the registrar.
 
 ## Repo map
 
