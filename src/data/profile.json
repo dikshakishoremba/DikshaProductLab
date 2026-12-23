@@ -1,9 +1,9 @@
 {
   "name": "Diksha Kishore",
   "siteName": "dikshaproductlab.web.app",
-  "eyebrow": "Product Manager · Software engineer turned PM",
-  "headline": "I have an eye for problems and use my engineering-business mindset to turn them into valuable solutions",
-  "tagline": "Product-minded, customer obsessed and business oriented. About 10 years across engineering and product, from supply-chain integrations to platform APIs.",
+  "eyebrow": "Technical Product Manager · Engineer turned PM · MBA",
+  "headline": "I find the friction customers feel, then build the product that removes it.",
+  "tagline": "A thoughtful, customer-obsessed product builder with a business mindset. 10+ years across engineering and product at Wipro, Software AG and JPMorganChase, now shipping faster with LLMs.",
   "photo": "/diksha-portrait.jpg",
   "photoAlt": "Portrait of Diksha Kishore",
   "cover": "/diksha-cover.jpg",
@@ -11,25 +11,26 @@
   "shareImage": "/og-cover.jpg",
   "resumeUrl": "/resume.pdf",
   "about": [
-    "I started as a software engineer at Wipro supporting Johnson & Johnson's medical-devices supply chain, grew into product ownership at Software AG, and now work as a platform product manager at JPMorganChase.",
-    "I'm most at home where infrastructure meets people: API migrations, data retention and self-service tools that make teams faster. I'm a builder-PM: I prototype, ship and measure small, meaningful products myself."
+    "I'm a thoughtful product builder: customer-obsessed, solution-oriented and business-minded. When I see friction standing between a customer and a better outcome, I dig into the root cause and build something that creates real value for the customer and the business.",
+    "That instinct started in engineering. Supporting 500+ supply-chain interfaces for a Fortune 500 company, I spotted redundant, time-consuming processes and automated them, long before LLMs. The problem-solving has only grown since; today I use LLMs to get from problem to working product faster.",
+    "I've worked across engineering and product at Wipro, Software AG and JPMorganChase, most recently in Payments and as a Technical Product Manager for platform APIs. Browse what I've shipped below, including projects I build outside my 9-to-5."
   ],
   "proof": [
     {
-      "value": "~10 yrs",
-      "label": "Software engineer turned product manager"
+      "value": "~65%",
+      "label": "Fewer 1:1 support requests after I built a self-service API portal with an LLM"
     },
     {
-      "value": "500+",
-      "label": "Supply-chain interfaces supported for a medical-devices client"
+      "value": "$800M",
+      "label": "Potential-revenue payments program; I ran weekly status for 91+ stakeholders across 10+ teams"
     },
     {
-      "value": "Still in use",
-      "label": "An internal tool I built from scratch, now run as a product"
+      "value": "10 hrs/wk",
+      "label": "Manual monitoring saved by a dashboard I built from scratch as an engineer"
     },
     {
-      "value": "MD-level",
-      "label": "Executive readouts at JPMorganChase"
+      "value": "17,000",
+      "label": "Users on the asset-lifecycle app I owned as Product Owner"
     }
   ],
   "links": {
@@ -37,5 +38,11 @@
     "github": "https://github.com/dikshakishoremba",
     "email": "dikshakishoremba@gmail.com",
     "substack": "https://productwithdiksha.substack.com/"
-  }
+  },
+  "experience": [
+    "JPMorganChase",
+    "Software AG",
+    "Wipro",
+    "Stevens Institute of Technology (MBA)"
+  ]
 }

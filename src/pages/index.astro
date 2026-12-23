@@ -16,7 +16,11 @@ const projects = (await getCollection('projects', ({ data }) => data.featured &&
       <div class="actions">
         <a class="btn btn-primary" href={profile.resumeUrl}>Download latest resume</a>
         <a class="btn btn-ghost" href="#work">See what I've built</a>
+        {profile.links.email && <a class="btn btn-link" href={`mailto:${profile.links.email}`}>Email me →</a>}
       </div>
+      {profile.experience.length > 0 && (
+        <p class="experience"><span>Experience</span> {profile.experience.join(' · ')}</p>
+      )}
     </div>
     <div class="hero-photo">
       {profile.photo

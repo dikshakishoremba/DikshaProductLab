@@ -1,8 +1,8 @@
 ---
 title: API documentation portal
 tag: Self-service docs
-summary: Built a searchable, self-service API doc page from scratch with an LLM. The team still maintains and updates it.
-result: "[ADD USAGE METRIC]"
+summary: API consumers across 7 product pillars depended on 1:1 calls to find answers. I researched the real problem, then built a multi-view, self-service API documentation portal with an LLM.
+result: "~65% fewer 1:1 support requests"
 status: shipped
 order: 3
 featured: true
