@@ -4,7 +4,7 @@ tag: Self-service docs
 summary: API consumers across 7 product pillars depended on 1:1 calls to find answers. I researched the real problem, then built a multi-view, self-service API documentation portal with an LLM.
 result: "~65% fewer 1:1 support requests"
 status: shipped
-order: 3
+order: 2
 featured: true
 ---
 
