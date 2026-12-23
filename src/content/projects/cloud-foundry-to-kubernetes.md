@@ -1,10 +1,11 @@
-title	Platform Modernization: Cloud Foundry → Kubernetes
-tag	Product build · Platform Modernization"
-summary	Developed a standardized infrastructure migration strategy across 7 engineering teams, identifying 200+ APIs and designing a 17-step migration playbook with automation and AI-assisted engineering opportunities
-status	shipped
-order	2
-featured	true
-
+---
+title: "Platform Modernization: Cloud Foundry → Kubernetes"
+tag:	"Product build · Platform Modernization"
+summary:	Developed a standardized infrastructure migration strategy across 7 engineering teams, identifying 200+ APIs and designing a 17-step migration playbook with automation and AI-assisted engineering opportunities
+status:	shipped
+order:	2
+featured:	true
+---
 ## Problem
 
 As part of an enterprise-wide infrastructure modernization initiative, APIs, services, and packages were being migrated from Cloud Foundry to Kubernetes to improve platform performance and availability.
