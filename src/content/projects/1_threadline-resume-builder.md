@@ -7,7 +7,7 @@ thumbnail: /projects/threadline/thumbnail.jpg
 thumbnailAlt: "Threadline: from your career story to a resume that tells it"
 video: /projects/threadline/promo.mp4
 status: building
-order: 0
+order: 1
 featured: true
 ---
 
