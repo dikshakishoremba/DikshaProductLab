@@ -3,6 +3,9 @@ title: "Threadline: career-graph resume builder"
 tag: Product build · AI
 summary: Turns a plain-language career story into a graph of roles, XYZ accomplishments and skills, matches it to any job description, surfaces honest gaps, and writes a traceable 1-page ATS resume.
 result: Working app with job matching, gap interviews and a 5-point ATS acceptance gate
+thumbnail: /projects/threadline/thumbnail.jpg
+thumbnailAlt: "Threadline: from your career story to a resume that tells it"
+video: /projects/threadline/promo.mp4
 status: building
 order: 0
 featured: true

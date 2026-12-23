@@ -55,6 +55,12 @@ const projects = (await getCollection('projects', ({ data }) => data.featured &&
     <div class="cards">
       {projects.map((p) => (
         <a class="card" href={`/work/${p.id}`}>
+          {p.data.thumbnail && (
+            <span class="card-media">
+              <img src={p.data.thumbnail} alt={p.data.thumbnailAlt} loading="lazy" width="1280" height="720" />
+              {p.data.video && <span class="play-badge" aria-hidden="true">▶ Watch the demo</span>}
+            </span>
+          )}
           <span class="tag">{p.data.tag}</span>
           <span class="title">{p.data.title}</span>
           <span class="summary">{p.data.summary}</span>

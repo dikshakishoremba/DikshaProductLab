@@ -16,6 +16,11 @@ const { Content } = await render(project);
     <p class="eyebrow" style="margin-top: 32px">{project.data.tag} · {project.data.status}</p>
     <h1 class="display">{project.data.title}</h1>
     <p class="tagline" style="font-size: 20px; color: var(--muted); max-width: 720px">{project.data.summary}</p>
+    {project.data.video
+      ? <video class="case-media" controls preload="metadata" playsinline poster={project.data.thumbnail} src={project.data.video}>
+          <a href={project.data.video}>Watch the video</a>
+        </video>
+      : project.data.thumbnail && <img class="case-media" src={project.data.thumbnail} alt={project.data.thumbnailAlt} width="1280" height="720" />}
     <div class="prose"><Content /></div>
   </article>
 </Base>
