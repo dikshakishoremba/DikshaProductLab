@@ -16,7 +16,7 @@
 
 ## Phase 2: Go live
 - [x] Live on Firebase Hosting: https://dikshaproductlab.web.app
-- [ ] Automatic deploys from GitHub (workflow files + service-account secret)
+- [x] Automatic deploys from GitHub on every push to `main` (`.github/workflows/firebase-hosting-merge.yml` + `FIREBASE_SERVICE_ACCOUNT_DIKSHAPRODUCTLAB` secret)
 - [ ] Buy `productwithdiksha.com` and connect it in Firebase Hosting
 - [ ] Analytics (Google Analytics for Firebase, optional)
 - [ ] Decide repo visibility (currently public)

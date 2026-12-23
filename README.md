@@ -37,8 +37,8 @@ npm run preview    # serve the production build
 
 Live at **https://dikshaproductlab.web.app** (Firebase project `dikshaproductlab`, free Spark plan).
 
-- **Manual deploy** (from Cloud Shell, inside the repo): `git pull && npm run build && firebase deploy`
-- **Automatic deploy:** a GitHub Action builds and deploys on every push to `main` (workflow files in `.github/workflows/`).
+- **Manual deploy (fallback)** from Cloud Shell, inside the repo: `gcloud config set project dikshaproductlab && git pull && npm run build && firebase deploy`
+- **Automatic deploy (default):** commit to `main` and the GitHub Action `Deploy to Firebase Hosting` builds and publishes the site in ~2 minutes. Watch it in the repo's **Actions** tab (✅ live, ❌ failed). It can also be run by hand there with **Run workflow**. It uses the repo secret `FIREBASE_SERVICE_ACCOUNT_DIKSHAPRODUCTLAB` (deploy-only service account `github-deployer`).
 - **Custom domain:** Firebase console → Hosting → Add custom domain → `productwithdiksha.com`, then add the DNS records it shows at the registrar.
 
 ## Repo map
