@@ -1,10 +1,11 @@
 ---
 title: "Platform Modernization: Cloud Foundry → Kubernetes"
-tag:	"Product build · Platform Modernization"
-summary:	Developed a standardized infrastructure migration strategy across 7 engineering teams, identifying 200+ APIs and designing a 17-step migration playbook with automation and AI-assisted engineering opportunities
-status:	shipped
-order:	2
-featured:	true
+tag: "Product build · Platform Modernization"
+summary: Developed a standardized infrastructure migration strategy across 7 engineering teams, identifying 200+ APIs and designing a 17-step migration playbook with automation and AI-assisted engineering opportunities
+result: "17-step playbook accepted by leadership; ~43% potential effort savings (35 → 20 story points)"
+status: shipped
+order: 2
+featured: true
 ---
 ## Problem
 

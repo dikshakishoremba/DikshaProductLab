@@ -10,7 +10,7 @@ const projects = defineCollection({
     title: z.string(),
     tag: z.string(),
     summary: z.string(),
-    result: z.string(),
+    result: z.string().default(''),
     status: z.enum(['shipped', 'in use', 'building', 'paused']),
     order: z.number().default(99),
     featured: z.boolean().default(false),

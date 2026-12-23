@@ -58,7 +58,7 @@ const projects = (await getCollection('projects', ({ data }) => data.featured &&
           <span class="tag">{p.data.tag}</span>
           <span class="title">{p.data.title}</span>
           <span class="summary">{p.data.summary}</span>
-          <span class="result">Result: {p.data.result}</span>
+          {p.data.result && <span class="result">Result: {p.data.result}</span>}
         </a>
       ))}
     </div>
