@@ -4,7 +4,7 @@ tag: "Product build · Language learning"
 summary: A phone app that teaches a Hindi-speaking parent the English she needs to travel to the US alone, using Hindi meanings, Hindi-script pronunciation, short quizzes and cards she can show to airport staff.
 result: "Live app with 121 words and phrases across 9 topics; works without internet once opened"
 status: shipped
-order: 4
+order: 3
 featured: true
 ---
 
