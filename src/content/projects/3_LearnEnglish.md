@@ -8,7 +8,7 @@ order: 3
 featured: true
 ---
 
-**Live app:** https://learnenglish-4d970.web.app
+**Live app:** https://learnenglish-4d970.web.app/chalo-english/
 
 ## Problem
 
@@ -49,7 +49,7 @@ As the product owner, I defined the need, the learner, the scope and the content
 
 ## Result
 
-- Released a working app at [learnenglish-4d970.web.app](https://learnenglish-4d970.web.app).
+- Released a working app at [learnenglish-4d970.web.app/chalo-english](https://learnenglish-4d970.web.app/chalo-english/).
 - Covered 121 words and phrases across 9 topics, from airport signs to medium-level vocabulary.
 - Confirmed in a test browser that lessons, quizzes, cards and photos open without internet.
 

@@ -148,12 +148,3 @@ img.photo, .cover img { height: auto; }
 .btn-link:hover { color: var(--ink); }
 .experience { margin: 28px 0 0; font-size: 15px; line-height: 1.6; color: var(--ink); font-weight: 500; }
 .experience span { margin-right: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
-
-/* All projects page (src/data/apps.json) */
-.page-intro { margin: 0; font-size: 20px; line-height: 1.5; color: var(--muted); }
-.apps { margin: 32px 0 0; padding: 0; list-style: none; }
-.apps .card:hover { transform: none; border-color: var(--border); }
-.apps .title, .apps .summary { margin: 0; }
-.app-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: auto; padding-top: 8px; }
-.app-links .btn { padding: 12px 20px; font-size: 15px; }
-.app-link { padding: 12px 0; font-size: 15px; font-weight: 600; }
