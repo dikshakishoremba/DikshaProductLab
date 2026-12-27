@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import { profile } from '../lib/profile';
 
-interface Props { title?: string; description?: string }
-const { title = `${profile.name} · Product Manager`, description = profile.tagline } = Astro.props;
+interface Props { title?: string; description?: string; showNav?: boolean }
+const { title = `${profile.name} · Product Manager`, description = profile.tagline, showNav = true } = Astro.props;
 const { links } = profile;
 ---
 <!doctype html>
@@ -25,14 +25,16 @@ const { links } = profile;
   <div class="wrap">
     <header class="site-header">
       <a class="brand" href="/">{profile.name}</a>
-      <nav class="nav" aria-label="Main">
-        <a href="/#about">About</a>
-        <a href="/#work">Portfolio</a>
-        <a href="/projects">All projects</a>
-        <a href="/dashboard">Problem dashboard</a>
-        <a href="/content">Content</a>
-        <a class="btn btn-primary" href={profile.resumeUrl}>Resume</a>
-      </nav>
+      {showNav && (
+        <nav class="nav" aria-label="Main">
+          <a href="/#about">About</a>
+          <a href="/#work">Portfolio</a>
+          <a href="/projects">All projects</a>
+          <a href="/dashboard">Problem dashboard</a>
+          <a href="/content">Content</a>
+          <a class="btn btn-primary" href={profile.resumeUrl}>Resume</a>
+        </nav>
+      )}
     </header>
 
     <main>
