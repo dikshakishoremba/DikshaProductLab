@@ -1,0 +1,45 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const apps = await Promise.all(
+  (await getCollection('apps', ({ data }) => !data.draft))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map(async ({ data }) => {
+      const study = data.caseStudy && (await getEntry(data.caseStudy));
+      if (data.caseStudy && !study) throw new Error(`apps.json: "${data.name}" points to a missing case study "${data.caseStudy.id}"`);
+      return { ...data, studyUrl: study && !study.data.draft ? `/work/${study.id}` : undefined };
+    }),
+);
+---
+<Base title="All projects · Diksha Kishore" description="Every project I have built or am building, with links to open each one.">
+  <section class="page">
+    <h1 class="display">All projects</h1>
+    <p class="page-intro">Everything I've built or am building, in one place.</p>
+    <ul class="cards apps">
+      {apps.map((app) => (
+        <li class="card">
+          {app.image && (
+            <span class="card-media">
+              <img src={app.image} alt={app.imageAlt} width="1280" height="720" />
+            </span>
+          )}
+          <span class="tag">{app.status[0].toUpperCase() + app.status.slice(1)}</span>
+          <h2 class="title">{app.name}</h2>
+          <p class="summary">{app.summary}</p>
+          {(app.openUrl || app.codeUrl || app.studyUrl) && (
+            <div class="app-links">
+              {app.openUrl && <a class="btn btn-primary" href={app.openUrl} aria-label={`Open ${app.name}`}>Open app</a>}
+              {app.codeUrl && (
+                <a class={app.openUrl ? 'app-link' : 'btn btn-primary'} href={app.codeUrl} aria-label={`${app.name} on GitHub${app.codePrivate ? ' (private)' : ''}`}>
+                  {app.openUrl ? 'GitHub' : 'View on GitHub'}{app.codePrivate && ' (private)'}
+                </a>
+              )}
+              {app.studyUrl && <a class="app-link" href={app.studyUrl} aria-label={`${app.name} case study`}>Case study</a>}
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
